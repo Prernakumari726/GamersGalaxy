@@ -1,0 +1,24 @@
+body {
+    background-color: black;
+    font-size: xx-large;
+    text-align: center;
+    color:rgb(186, 185, 185);
+    text-shadow: 2px 2px rgb(99, 97, 97);
+}
+
+#board {
+    height: 532px;
+    width: 475px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: whitesmoke;
+    border: 10px solid lightgrey;
+}
+
+.card {
+    height: 128px;
+    width: 90px;
+    margin: 2.5px;
+}
+
