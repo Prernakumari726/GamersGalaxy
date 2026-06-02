@@ -31,4 +31,3 @@ This project is designed using **HTML, CSS, and JavaScript** with a modern gamin
 - HTML5
 - CSS
 - JavaScript
-- 
